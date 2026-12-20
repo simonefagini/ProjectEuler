@@ -11,7 +11,7 @@ Each file is standalone and prints its answer.
 ## Solutions
 
 | Problem | Topic |
-|---|---|---|
+|---|---|
 | [0](problem_000.py) | Registration (sum of odd squares) |
 | [1](problem_001.py) | [Multiples of 3 or 5](https://projecteuler.net/problem=1) |
 | [2](problem_002.py) | [Even Fibonacci numbers](https://projecteuler.net/problem=2) |
