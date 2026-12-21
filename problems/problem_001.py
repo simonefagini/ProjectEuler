@@ -1,11 +1,18 @@
 #https://projecteuler.net/problem=1
 
-upperLimit = 1000
-multiples = []
+# If we list all the natural numbers below 10 that are multiples of 3 or 5, we get 3, 5, 6 and 9. The sum of these multiples is 23.
+# Find the sum of all the multiples of 3 or 5 below 1000.
 
-for i in range(1,upperLimit):
-	if i % 3 == 0 or i % 5 == 0:
-		multiples.append(i)
+def multiples_of_3_or_5():
 
-totalSum = sum(multiples)
-print(totalSum)
+	upperLimit = 1000
+	multiples = []
+
+	for i in range(1,upperLimit):
+		if i % 3 == 0 or i % 5 == 0:
+			multiples.append(i)
+
+	totalSum = sum(multiples)
+	return totalSum
+
+print(multiples_of_3_or_5())

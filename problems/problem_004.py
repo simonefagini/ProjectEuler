@@ -1,5 +1,8 @@
 #https://projecteuler.net/problem=4
 
+# A palindromic number reads the same both ways. The largest palindrome made from the product of two 2-digit numbers is 9009 = 91 x 99.
+# Find the largest palindrome made from the product of two 3-digit numbers.
+
 # Improvement: no list needed. Keep a running maximum instead:
 #   best = 0
 #   ...
@@ -7,8 +10,6 @@
 #       best = test
 # This saves memory, and the cheap "test > best" check runs first,
 # so the palindrome check is skipped for products that can't win.
-palindromes = []
-
 def isPalindrome(number):
 
 	number = str(number)
@@ -26,11 +27,17 @@ def isPalindrome(number):
 
 	return True
 
-# j starts at i because i*j == j*i, so checking both orders is redundant.
-for i in range(100,1000):
-	for j in range(i,1000):
-		test = i*j
-		if isPalindrome(test):
-			palindromes.append(test)
+def largest_palindrome_product():
 
-print(max(palindromes))
+	palindromes = []
+
+	# j starts at i because i*j == j*i, so checking both orders is redundant.
+	for i in range(100,1000):
+		for j in range(i,1000):
+			test = i*j
+			if isPalindrome(test):
+				palindromes.append(test)
+
+	return max(palindromes)
+
+print(largest_palindrome_product())
